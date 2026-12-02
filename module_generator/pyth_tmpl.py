@@ -28,8 +28,8 @@ sys.path=sys.path+[${python_path}]
 import ${module}_ORB__POA
 import calcium
 import dsccalcium
-from salome.kernel import SALOME
-from salome.kernel import Engines
+import SALOME
+import Engines
 import pickle
 
 try:

@@ -32,7 +32,7 @@ else:
  from PyQt5 import QtCore, uic, QtWidgets
  from PyQt5.QtCore import pyqtSlot as QtPySlot
 
-from salome.kernel import salome
+import salome
 import pycompos_ORB
 
 # Get SALOME PyQt interface
