@@ -8,8 +8,8 @@
 #
 # Test du composant CALCUL
 #
-from salome.kernel import SALOME
-from salome.kernel import salome
+import SALOME
+import salome
 salome.salome_init()
 print("Test du composant CALCUL genere par hxx2salome")
 import hxxcompos_ORB
